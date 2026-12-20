@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.env
+.DS_Store
+# Dataset archive stays out of the repo; README links the UCI source instead.
+sms+spam+collection.zip
+SMSSpamCollection
+# model.pkl and vectorizer.pkl ARE committed: app.py needs them and both are small
+# (94 KB / 178 KB), so `streamlit run app.py` works right after cloning.
